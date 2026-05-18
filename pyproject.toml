@@ -1,0 +1,28 @@
+[project]
+name = "pandapower-playground"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.9",
+    "numba>=0.65.1",
+    "numpy>=2.2.6",
+    "pandapower>=3.4.0",
+    "pandas>=2.3.3",
+    "plotly>=6.7.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "ruff>=0.15.13",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
